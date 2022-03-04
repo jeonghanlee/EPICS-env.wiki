@@ -1,8 +1,8 @@
 # EPICS Docker Image based on Debian Buster
 
-This is the playground to understand how Docker works in terms of `mount` or `volume`. I think, there is no good usage scenario for this kind of Docker image.
+This is the playground to understand how Docker works in terms of `mount` or `volume.` I think there is no good usage scenario for this kind of Docker image.
 
-## Standalone EPICS Envioronment within a Running Docker Container
+## Standalone EPICS Environment within a Running Docker Container
 
 ```bash
 docker run -it --rm --name=epics jeonghanlee/epics:latest
@@ -77,9 +77,9 @@ New : TST{Htr:1}Pwr-Cmd              Off
 
 ## Volume
 
-So, far I don't figure out how I mount(?) the container folder to a host system. The option `-v` will void all `/epics/` folder within the container.
+So far, I don't figure out how I mount(?) the container folder to a host system. The option `-v` will void all `/epics/` folders within the container.
 
-## Run with Volume mount
+## Run with a Volume mount
 
 ```bash
 docker run -it --rm --name=epics --mount source=epics,target=/epics/epics-7.0.4 jeonghanlee/epics:latest
