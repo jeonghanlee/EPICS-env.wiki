@@ -1,3 +1,3 @@
 Welcome to the EPICS-env wiki!
 
-* [Docker Image](../Docker-Image)
+* [Docker Image](Docker-Image)
